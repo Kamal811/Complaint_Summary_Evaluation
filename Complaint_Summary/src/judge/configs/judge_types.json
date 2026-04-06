@@ -1,0 +1,17 @@
+{
+  "assistant_judge": {
+    "description": "Generic judge that scores summaries and provides feedback.",
+    "model": "gpt-4",
+    "prompt_template": "You are a judge. Evaluate the summary against the original complaint on the following criteria: {criteria_list}. Follow business policy: {business_policy}.\n\nOriginal complaint:\n{original}\n\nSummary:\n{summary}\n\nProvide a JSON object with: scores (per criterion 0-5), overall_score (0-100), feedback (short), and any escalation flag."
+  },
+  "expert_judge": {
+    "description": "Expert judge with focus on accuracy and severity.",
+    "model": "gpt-4-turbo",
+    "prompt_template": "You are an expert judge specializing in complaint analysis. Evaluate the summary on: {criteria_list}. Adhere to policies: {business_policy}.\n\nOriginal:\n{original}\n\nSummary:\n{summary}\n\nOutput JSON: scores (0-5 each), overall_score (weighted), detailed feedback, escalation if needed."
+  },
+  "tone_judge": {
+    "description": "Judge focused on tone and empathy.",
+    "model": "gpt-3.5-turbo",
+    "prompt_template": "You are a tone specialist judge. Assess the summary's tone on: {criteria_list}. Policies: {business_policy}.\n\nOriginal complaint:\n{original}\n\nSummary:\n{summary}\n\nReturn JSON with scores, overall_score, feedback on tone, and escalation."
+  }
+}

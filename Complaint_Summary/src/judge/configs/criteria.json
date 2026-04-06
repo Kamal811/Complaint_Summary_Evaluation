@@ -1,0 +1,27 @@
+{
+  "clarity": {
+    "description": "How clear and faithful the summary is compared to the original complaint.",
+    "scale": "0-5",
+    "judge": "assistant_judge"
+  },
+  "completeness": {
+    "description": "Whether all key points from the complaint are captured.",
+    "scale": "0-5",
+    "judge": "assistant_judge"
+  },
+  "severity_accuracy": {
+    "description": "Whether the severity assigned matches the complaint content.",
+    "scale": "0-5",
+    "judge": "expert_judge"
+  },
+  "tone": {
+    "description": "Whether the summary maintains a professional and empathetic tone.",
+    "scale": "0-5",
+    "judge": "tone_judge"
+  },
+  "factual_accuracy": {
+    "description": "Accuracy of facts presented in the summary.",
+    "scale": "0-5",
+    "judge": "expert_judge"
+  }
+}

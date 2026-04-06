@@ -1,0 +1,10 @@
+{
+  "privacy": "Do not reveal any personal data in outputs. Mask identifiers.",
+  "escalation": "High or critical severity must trigger escalation to operations team.",
+  "severity_to_profile": {
+    "low": "basic_profile",
+    "medium": "standard_profile",
+    "high": "strict_profile",
+    "critical": "comprehensive_profile"
+  }
+}
